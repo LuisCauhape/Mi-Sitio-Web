@@ -891,7 +891,24 @@ body.welcome-lock { overflow: hidden; }
       }
     }
 
-</style>
+
+    /* FIX: contraste de las tarjetas de trabajos en móviles */
+    @media (max-width: 768px) {
+      #trabajos .works-grid > .work-card,
+      #trabajos .works-grid > .work-card.reveal {
+        background: var(--paper);
+        color: var(--ink);
+        border: 1px solid rgba(23,36,33,.16);
+      }
+      #trabajos .work-card .work-info strong {
+        color: var(--ink) !important;
+      }
+      #trabajos .work-card .work-info p {
+        color: #40514C !important;
+      }
+    }
+
+  </style>
 </head>
 <body>
 <div id="welcome" role="dialog" aria-label="Bienvenida">
