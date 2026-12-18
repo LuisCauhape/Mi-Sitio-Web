@@ -872,7 +872,26 @@ body.welcome-lock { overflow: hidden; }
     .guino { opacity: 0; animation: guino 1.5s .8s steps(1, end); }
     @keyframes guino { 0% { opacity: 1; } 25% { opacity: 0; } 45% { opacity: 1; } 80%, 100% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { #welcome .carita, .guino { animation: none; } #mobile-menu { transition: none; } }
-  </style>
+  
+    /* ── FIX CONTRASTE TARJETAS DE TRABAJOS EN MOBILE ── */
+    @media (max-width: 768px) {
+      #trabajos .works-grid > .work-card,
+      #trabajos .works-grid > .work-card.reveal {
+        background: var(--paper) !important;
+        color: var(--ink) !important;
+        border: 1px solid rgba(23,36,33,.16);
+      }
+
+      #trabajos .work-card .work-info strong {
+        color: var(--ink) !important;
+      }
+
+      #trabajos .work-card .work-info p {
+        color: #40514C !important;
+      }
+    }
+
+</style>
 </head>
 <body>
 <div id="welcome" role="dialog" aria-label="Bienvenida">
